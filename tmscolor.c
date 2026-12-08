@@ -824,7 +824,7 @@ int main(int argc, char *argv[])
     }
     /* Generate flip bit table */
     for (c = 0; c < 256; c++) {
-        flip_bits[c] = ((c & 0x80) >> 7) | ((c & 0x40) >> 5) | ((c & 0x20) >> 3) | ((c & 0x10) >> 1) | ((c & 0x08) << 1) | ((c & 0x04) >> 3) | ((c & 0x02) >> 5) | ((c & 0x01) << 7);
+        flip_bits[c] = ((c & 0x80) >> 7) | ((c & 0x40) >> 5) | ((c & 0x20) >> 3) | ((c & 0x10) >> 1) | ((c & 0x08) << 1) | ((c & 0x04) << 3) | ((c & 0x02) << 5) | ((c & 0x01) << 7);
     }
     fprintf(stdout, "Processing: %s\n", argv[arg]);
     png_file = 0;
